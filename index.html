@@ -1,0 +1,43 @@
+<body>
+    <div style="max-width: 600px; margin: 2rem auto; padding: 0 1rem;">
+        <h1>Supabase Todo</h1>
+
+        <!-- AUTH SECTION (Visible when logged out) -->
+        <div id="authContainer">
+            <div id="loginForm">
+                <h2>Login</h2>
+                <input type="email" id="email" placeholder="Email" style="display:block; width: 100%; margin-bottom: 10px; padding: 8px;">
+                <input type="password" id="password" placeholder="Password" style="display:block; width: 100%; margin-bottom: 10px; padding: 8px;">
+                <button id="loginBtn">Login</button>
+                <button id="showSignupBtn">Need an account? Sign Up</button>
+            </div>
+
+            <div id="signupForm" style="display:none;">
+                <h2>Sign Up</h2>
+                <input type="email" id="signupEmail" placeholder="Email" style="display:block; width: 100%; margin-bottom: 10px; padding: 8px;">
+                <input type="password" id="signupPassword" placeholder="Password" style="display:block; width: 100%; margin-bottom: 10px; padding: 8px;">
+                <button id="signupBtn">Sign Up</button>
+                <button id="showLoginBtn">Have an account? Login</button>
+            </div>
+            <p id="authMessage" style="color: red;"></p>
+        </div>
+
+        <!-- APP SECTION (Visible when logged in) -->
+        <div id="appContainer" style="display:none;">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+                <h2>My Tasks</h2>
+                <button id="logoutBtn">Logout</button>
+            </div>
+            <div>
+                <input type="text" id="taskInput" placeholder="New task..." style="padding: 0.5rem; width: 70%;">
+                <button id="addBtn">Add</button>
+            </div>
+            <ul id="taskList" style="list-style: none; padding: 0;"></ul>
+        </div>
+    </div>
+
+    <!-- Load Supabase Library -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <!-- Load Your Custom Script -->
+    <script src="script.js"></script>
+</body>
